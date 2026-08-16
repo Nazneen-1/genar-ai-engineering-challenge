@@ -1,0 +1,209 @@
+{
+  "source": {
+    "dataset": "Bisoprolol ICSR sample",
+    "total_rows": 1068,
+    "unique_safety_reports": 1024
+  },
+  "case_statistics": {
+    "total_cases": 1024,
+    "serious_cases": 1023,
+    "non_serious_cases": 1,
+    "expedited_cases": 1023
+  },
+  "demographics": {
+    "sex_distribution": {
+      "female": 503,
+      "male": 493,
+      "nan": 28
+    },
+    "age": {
+      "count": 941,
+      "minimum": 1.0,
+      "maximum": 104.0,
+      "average": 70.08,
+      "missing_cases": 83
+    }
+  },
+  "top_adverse_events": [
+    {
+      "preferred_term": "Acute kidney injury",
+      "occurrences": 22
+    },
+    {
+      "preferred_term": "Drug ineffective",
+      "occurrences": 12
+    },
+    {
+      "preferred_term": "Cerebral haemorrhage",
+      "occurrences": 7
+    },
+    {
+      "preferred_term": "Hyponatraemia",
+      "occurrences": 6
+    },
+    {
+      "preferred_term": "Cholestasis",
+      "occurrences": 6
+    },
+    {
+      "preferred_term": "Hypokalaemia",
+      "occurrences": 6
+    },
+    {
+      "preferred_term": "Hepatic cytolysis",
+      "occurrences": 5
+    },
+    {
+      "preferred_term": "Drug interaction",
+      "occurrences": 5
+    },
+    {
+      "preferred_term": "Joint swelling",
+      "occurrences": 5
+    },
+    {
+      "preferred_term": "Muscle spasms",
+      "occurrences": 4
+    },
+    {
+      "preferred_term": "Pemphigoid",
+      "occurrences": 4
+    },
+    {
+      "preferred_term": "Cardiogenic shock",
+      "occurrences": 4
+    },
+    {
+      "preferred_term": "Atrioventricular block",
+      "occurrences": 4
+    },
+    {
+      "preferred_term": "Hypotension",
+      "occurrences": 4
+    },
+    {
+      "preferred_term": "Pneumonitis",
+      "occurrences": 4
+    }
+  ],
+  "additional_reporting_information": {
+    "report_type": [
+      {
+        "value": "spontaneous report",
+        "occurrences": 1056
+      },
+      {
+        "value": "report from study",
+        "occurrences": 12
+      }
+    ],
+    "country": [
+      {
+        "value": "eu",
+        "occurrences": 356
+      },
+      {
+        "value": "united kingdom",
+        "occurrences": 285
+      },
+      {
+        "value": "france",
+        "occurrences": 189
+      },
+      {
+        "value": "canada",
+        "occurrences": 58
+      },
+      {
+        "value": "italy",
+        "occurrences": 53
+      },
+      {
+        "value": "germany",
+        "occurrences": 43
+      },
+      {
+        "value": "spain",
+        "occurrences": 27
+      },
+      {
+        "value": "poland",
+        "occurrences": 21
+      },
+      {
+        "value": "portugal",
+        "occurrences": 10
+      },
+      {
+        "value": "belgium",
+        "occurrences": 4
+      }
+    ],
+    "age_group": [
+      {
+        "value": "elderly",
+        "occurrences": 19
+      },
+      {
+        "value": "adult",
+        "occurrences": 9
+      },
+      {
+        "value": "neonate",
+        "occurrences": 3
+      }
+    ],
+    "reaction_outcome": [
+      {
+        "value": "recovered/resolved",
+        "occurrences": 147
+      },
+      {
+        "value": "recovering/resolving",
+        "occurrences": 82
+      },
+      {
+        "value": "recovered/resolved,recovered/resolved",
+        "occurrences": 76
+      },
+      {
+        "value": "not recovered/not resolved/ongoing",
+        "occurrences": 67
+      },
+      {
+        "value": "unknown",
+        "occurrences": 66
+      },
+      {
+        "value": "recovered/resolved,recovered/resolved,recovered/resolved",
+        "occurrences": 52
+      },
+      {
+        "value": "unknown,unknown",
+        "occurrences": 35
+      },
+      {
+        "value": "recovering/resolving,recovering/resolving",
+        "occurrences": 29
+      },
+      {
+        "value": "recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved",
+        "occurrences": 29
+      },
+      {
+        "value": "unknown,unknown,unknown",
+        "occurrences": 23
+      }
+    ],
+    "drug_characterization": [],
+    "indication": []
+  },
+  "grounding_rules": [
+    "Use only information contained in this evidence package.",
+    "Do not invent numerical values.",
+    "Do not invent patient details.",
+    "Do not infer causality unless explicitly supported.",
+    "Every numerical claim must match the evidence.",
+    "If information is unavailable, state that it is unavailable."
+  ]
+}
